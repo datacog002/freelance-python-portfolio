@@ -1,0 +1,10 @@
+# FileRenamer
+
+Renames multiple files in a folder using a consistent pattern like file_001.txt, file_002.txt, etc.
+
+## How to Use
+
+1. Place the files you want to rename in the `rename_samples/` folder.
+2. Run the script:
+```bash
+python file_renamer.py

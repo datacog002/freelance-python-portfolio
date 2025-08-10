@@ -1,0 +1,10 @@
+# DataConverter
+
+Converts between CSV, Excel, and JSON file formats using Python and pandas.
+
+## How to Use
+
+1. Edit the `convert_file(...)` call at the bottom of the script with your desired input and output format.
+2. Run the script:
+```bash
+python data_converter.py

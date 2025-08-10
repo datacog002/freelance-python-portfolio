@@ -1,0 +1,11 @@
+# ExcelCleaner
+
+Cleans messy Excel files by removing duplicates, filling missing values, and filtering rows using Python and pandas.
+
+## How to Use
+
+1. Place your messy Excel file in the same folder.
+2. Run the script using:
+```bash
+python excel_cleaner.py
+

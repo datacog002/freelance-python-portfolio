@@ -1,0 +1,3 @@
+Title: I will bulk rename your files with custom names or numbering
+Description:
+Got hundreds of messy file names? I’ll build or run a custom Python script that renames them cleanly — using numbering, keywords, or any pattern you want. Works for invoices, images, receipts, backups, and more. Clean, reliable, and fast!

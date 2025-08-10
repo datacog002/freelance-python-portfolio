@@ -1,0 +1,9 @@
+# WebScraper
+
+Scrapes book titles, prices, and links from an e-commerce test site and saves them in CSV format.
+
+## How to Use
+
+1. Run the script:
+```bash
+python web_scraper.py

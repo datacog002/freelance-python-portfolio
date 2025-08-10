@@ -1,0 +1,5 @@
+Title: I will clean your messy Excel or CSV data using Python
+Description:
+Tired of dealing with messy spreadsheets? I’ll automate the cleaning process using Python — removing duplicates, filling missing values, filtering rows, and giving you a perfect Excel or CSV in no time. Ideal for business data, inventory, reports, and more.
+Delivery: within 24 hours
+Formats Supported: .xlsx, .csv

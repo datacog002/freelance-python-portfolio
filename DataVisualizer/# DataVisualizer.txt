@@ -1,0 +1,10 @@
+# DataVisualizer
+
+Creates bar and pie charts from CSV data using Python and matplotlib.
+
+## How to Use
+
+1. Add a CSV file with numeric data (e.g., Name and Age).
+2. Run the script:
+```bash
+python data_visualizer.py
